@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "mathar379464-bounded-path-recurrences",
-  "version": 3,
-  "repository_url": "https://github.com/mathesis-papers/mathar379464-bounded-path-recurrences",
-  "site_url": "https://papers.trureturing.org/mathar379464-bounded-path-recurrences/",
   "doi": "10.5281/zenodo.24486647",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/mathar379464-bounded-path-recurrences",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/mathar379464-bounded-path-recurrences/",
   "slides": [],
-  "visualizations": []
+  "version": 3,
+  "visualizations": [],
+  "work": "mathar379464-bounded-path-recurrences"
 }
