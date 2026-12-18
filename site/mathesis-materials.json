@@ -1,6 +1,9 @@
 {
   "doi": "10.5281/zenodo.24486647",
-  "reading": {},
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.24486646-mathar-s-path-recurrences-and-alternative-proofs-of-prodinger-s-enumeration/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.24486646-mathar-s-path-recurrences-and-alternative-proofs-of-prodinger-s-enumeration/zh/"
+  },
   "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24486646-mathar-s-path-recurrences-and-alternative-proofs-of-prodinger-s-enumeration",
   "schema": "mathesis.materials.v1",
   "site_url": "https://papers.trureturing.org/10.5281-zenodo.24486646-mathar-s-path-recurrences-and-alternative-proofs-of-prodinger-s-enumeration/",
